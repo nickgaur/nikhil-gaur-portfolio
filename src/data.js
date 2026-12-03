@@ -37,9 +37,10 @@ export const skillGroups = [
     label: "Frontend",
     items: [
       "ReactJS",
-      "Angular",
-      "JavaScript",
+      "NextJS",
+      "AngularJS",
       "JQuery",
+      "JavaScript",
       "Tailwind CSS",
       "Bootstrap",
       "HTML",
@@ -227,7 +228,7 @@ export const certifications = [
 ];
 
 export const achievements = [
-  "Solved 190+ problems on LeetCode",
+  "Solved 250+ problems on LeetCode",
   "Achieved 5-Star rating in Problem Solving on HackerRank",
   "Reached 2-Star rating on CodeChef",
 ];
