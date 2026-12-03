@@ -230,5 +230,5 @@ export const certifications = [
 export const achievements = [
   "Solved 250+ problems on LeetCode",
   "Achieved 5-Star rating in Problem Solving on HackerRank",
-  "Reached 2-Star rating on CodeChef",
+  "Grabbed 500+ Reputation points on Stackoverflow"
 ];
